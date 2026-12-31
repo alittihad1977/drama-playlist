@@ -7,7 +7,7 @@ https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
 https://stream.skynewsarabia.com/hls/sna.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.almayadeen.tv/images/logo/new-logo-small.png" group-title="أخبار عربية",الميادين
 https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://www.aljazeera.net/wp-content/uploads/2015/05/4ac04fdd-4e20-4929-9bad-d66b4bf90bb1.jpeg?quality=80&resize=686%2C513" group-title="أخبار عربية",سوريا TV
+#EXTINF:-1 tvg-logo="https://www.fadaatmedia.com/sites/default/files/2026-02/Syria_0.png" group-title="أخبار عربية",سوريا TV
 https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8
 #EXTINF:-1 tvg-logo="https://www.trt.net.tr/_nuxt/img/trt-arabi.494b29b.png" group-title="أخبار عربية",TRT العربية
 https://tv-trtarabi.medya.trt.com.tr/master.m3u8
