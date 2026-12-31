@@ -3,15 +3,15 @@
 https://live-hls-web-aja.getaj.net/AJA/index.m3u8
 #EXTINF:-1 group-title="أخبار عربية",العربية
 https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
-#EXTINF:-1 group-title="أخبار عربية",سكاي نيوز عربية
+#EXTINF:-1 tvg-logo="https://brandlogos.net/wp-content/uploads/2021/11/sky-news-logo-512x512.png" group-title="أخبار عربية",سكاي نيوز عربية
 https://stream.skynewsarabia.com/hls/sna.m3u8
 #EXTINF:-1 group-title="أخبار عربية",الميادين
 https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8
 #EXTINF:-1 group-title="أخبار عربية",سوريا TV
 https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8
-#EXTINF:-1 group-title="أخبار عربية",TRT العربية
+#EXTINF:-1 tvg-logo="https://brandlogos.net/wp-content/uploads/2013/06/trt-eps-vector-logo-400x400.png" group-title="أخبار عربية",TRT العربية
 https://tv-trtarabi.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 group-title="أخبار عربية",DW العربية
+#EXTINF:-1 tvg-logo="https://brandlogos.net/wp-content/uploads/2021/12/deutsche_welle-brandlogo.net_-512x512.png" group-title="أخبار عربية",DW العربية
 https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8
 #EXTINF:-1 group-title="أخبار عربية",الحدث
 https://live.alarabiya.net/alarabiapublish/alhadath.smil/alarabiapublish/alhadath_1080p/chunks.m3u8
