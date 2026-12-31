@@ -1,33 +1,33 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://brandlogos.net/wp-content/uploads/2016/06/al_jazeera_arabic-logo_brandlogos.net_vbnaz-512x892.png" group-title="أخبار عربية",الجزيرة
+#EXTINF:-1 tvg-logo="https://brandlogos.net/wp-content/uploads/2016/06/al_jazeera_arabic-logo_brandlogos.net_vbnaz-512x892.png" group-title="News",الجزيرة
 https://live-hls-web-aja.getaj.net/AJA/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/arabia.png" group-title="أخبار عربية",العربية
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/arabia.png" group-title="News",العربية
 https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://brandlogos.net/wp-content/uploads/2021/11/sky-news-logo-512x512.png" group-title="أخبار عربية",سكاي نيوز عربية
+#EXTINF:-1 tvg-logo="https://brandlogos.net/wp-content/uploads/2021/11/sky-news-logo-512x512.png" group-title="News",سكاي نيوز عربية
 https://stream.skynewsarabia.com/hls/sna.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.almayadeen.tv/images/logo/new-logo-small.png" group-title="أخبار عربية",الميادين
+#EXTINF:-1 tvg-logo="https://cdn.almayadeen.tv/images/logo/new-logo-small.png" group-title="News",الميادين
 https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/syria-tv.svg" group-title="أخبار عربية",سوريا TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/syria-tv.svg" group-title="News",سوريا TV
 https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8
-#EXTINF:-1 tvg-logo="https://www.trt.net.tr/_nuxt/img/trt-arabi.494b29b.png" group-title="أخبار عربية",TRT العربية
+#EXTINF:-1 tvg-logo="https://www.trt.net.tr/_nuxt/img/trt-arabi.494b29b.png" group-title="News",TRT العربية
 https://tv-trtarabi.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-logo="https://brandlogos.net/wp-content/uploads/2021/12/deutsche_welle-brandlogo.net_-512x512.png" group-title="أخبار عربية",DW العربية
+#EXTINF:-1 tvg-logo="https://brandlogos.net/wp-content/uploads/2021/12/deutsche_welle-brandlogo.net_-512x512.png" group-title="News",DW العربية
 https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.hunaden.com/user_images/news/23-04-15-519806543.jpg" group-title="أخبار عربية",الحدث
+#EXTINF:-1 tvg-logo="https://cdn.hunaden.com/user_images/news/23-04-15-519806543.jpg" group-title="News",الحدث
 https://live.alarabiya.net/alarabiapublish/alhadath.smil/alarabiapublish/alhadath_1080p/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://www.yemenvideo.com/uploads/france24_ar/2025/11/logo_france24_ar_20251107234058_83bdea7c.jpg" group-title="أخبار عربية",فرانس 24 العربية
+#EXTINF:-1 tvg-logo="https://www.yemenvideo.com/uploads/france24_ar/2025/11/logo_france24_ar_20251107234058_83bdea7c.jpg" group-title="News",فرانس 24 العربية
 https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_5000.m3u8
-#EXTINF:-1 tvg-logo="https://live-radio-channels.com/media/tv-logo/rt-arabic-1049.webp" group-title="أخبار عربية",RT العربية
+#EXTINF:-1 tvg-logo="https://live-radio-channels.com/media/tv-logo/rt-arabic-1049.webp" group-title="News",RT العربية
 https://rt-arb.rttv.com/dvr/rtarab/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://static.hiamag.com/styles/792x792/public/featured/2020/11/11/9908336-1117591675.jpg" group-title="أخبار عربية",الشرق للأخبار
+#EXTINF:-1 tvg-logo="https://static.hiamag.com/styles/792x792/public/featured/2020/11/11/9908336-1117591675.jpg" group-title="News",الشرق للأخبار
 https://live-news.asharq.com/asharq.m3u8
-#EXTINF:-1 tvg-logo="https://palsawa.com/thumb/1200x630/uploads/images/Wqt1L.jpg" group-title="قنوات عراقية",الشرق العراقية
+#EXTINF:-1 tvg-logo="https://palsawa.com/thumb/1200x630/uploads/images/Wqt1L.jpg" group-title="Iraq",الشرق العراقية
 https://5d94523502c2d.streamlock.net/home/mystream/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/dijlah.svg" group-title="قنوات عراقية",دجلة
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/dijlah.svg" group-title="Iraq",دجلة
 https://ghaasiflu.online/Dijlah/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://www.semakurd.net/sites/default/files/imagecache/400xY/shemis-tv.jpg" group-title="قنوات عراقية",شمس العراقية
+#EXTINF:-1 tvg-logo="https://www.semakurd.net/sites/default/files/imagecache/400xY/shemis-tv.jpg" group-title="Iraq",شمس العراقية
 https://stream.shams.tv/hls/stream.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/fraudiay79/logos/master/sa/spacetoon.png" group-title="أطفال",سبيستون
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/fraudiay79/logos/master/sa/spacetoon.png" group-title="Kids",سبيستون
 https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="محتوى خاص",MILF
 https://fasterwebtv.com/milf.m3u8
