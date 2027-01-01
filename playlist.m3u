@@ -15,7 +15,7 @@ https://tv-trtarabi.medya.trt.com.tr/master.m3u8
 https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.hunaden.com/user_images/news/23-04-15-519806543.jpg" group-title="News",الحدث
 https://live.alarabiya.net/alarabiapublish/alhadath.smil/alarabiapublish/alhadath_1080p/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://www.yemenvideo.com/uploads/images/Wqt1L.jpg" group-title="News",فرانس 24 العربية
+#EXTINF:-1 tvg-logo="https://www.yemenvideo.com/uploads/france24_ar/2025/11/logo_france24_ar_20251107234058_83bdea7c.jpg" group-title="News",فرانس 24 العربية
 https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_5000.m3u8
 #EXTINF:-1 tvg-logo="https://live-radio-channels.com/media/tv-logo/rt-arabic-1049.webp" group-title="News",RT العربية
 https://rt-arb.rttv.com/dvr/rtarab/playlist.m3u8
