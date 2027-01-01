@@ -1,83 +1,83 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://brandlogos.net/wp-content/uploads/2016/06/al_jazeera_arabic-logo_brandlogos.net_vbnaz-512x892.png" group-title="مباشر",الجزيرة
+#EXTINF:-1 tvg-logo="https://brandlogos.net/wp-content/uploads/2016/06/al_jazeera_arabic-logo_brandlogos.net_vbnaz-512x892.png" group-title="مباشر - أخبار",الجزيرة
 https://live-hls-web-aja.getaj.net/AJA/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/arabia.png" group-title="مباشر",العربية
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/arabia.png" group-title="مباشر - أخبار",العربية
 https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://brandlogos.net/wp-content/uploads/2021/11/sky-news-logo-512x512.png" group-title="مباشر",سكاي نيوز عربية
+#EXTINF:-1 tvg-logo="https://brandlogos.net/wp-content/uploads/2021/11/sky-news-logo-512x512.png" group-title="مباشر - أخبار",سكاي نيوز عربية
 https://stream.skynewsarabia.com/hls/sna.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.almayadeen.tv/images/logo/new-logo-small.png" group-title="مباشر",الميادين
+#EXTINF:-1 tvg-logo="https://cdn.almayadeen.tv/images/logo/new-logo-small.png" group-title="مباشر - أخبار",الميادين
 https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/syria-tv.svg" group-title="مباشر",سوريا TV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/syria-tv.svg" group-title="مباشر - أخبار",سوريا TV
 https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8
-#EXTINF:-1 tvg-logo="https://www.trt.net.tr/_nuxt/img/trt-arabi.494b29b.png" group-title="مباشر",TRT العربية
+#EXTINF:-1 tvg-logo="https://www.trt.net.tr/_nuxt/img/trt-arabi.494b29b.png" group-title="مباشر - أخبار",TRT العربية
 https://tv-trtarabi.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-logo="https://brandlogos.net/wp-content/uploads/2021/12/deutsche_welle-brandlogo.net_-512x512.png" group-title="مباشر",DW العربية
+#EXTINF:-1 tvg-logo="https://brandlogos.net/wp-content/uploads/2021/12/deutsche_welle-brandlogo.net_-512x512.png" group-title="مباشر - أخبار",DW العربية
 https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.hunaden.com/user_images/news/23-04-15-519806543.jpg" group-title="مباشر",الحدث
+#EXTINF:-1 tvg-logo="https://cdn.hunaden.com/user_images/news/23-04-15-519806543.jpg" group-title="مباشر - أخبار",الحدث
 https://live.alarabiya.net/alarabiapublish/alhadath.smil/alarabiapublish/alhadath_1080p/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://www.yemenvideo.com/uploads/france24_ar/2025/11/logo_france24_ar_20251107234058_83bdea7c.jpg" group-title="مباشر",فرانس 24 العربية
+#EXTINF:-1 tvg-logo="https://www.yemenvideo.com/uploads/france24_ar/2025/11/logo_france24_ar_20251107234058_83bdea7c.jpg" group-title="مباشر - أخبار",فرانس 24 العربية
 https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_5000.m3u8
-#EXTINF:-1 tvg-logo="https://live-radio-channels.com/media/tv-logo/rt-arabic-1049.webp" group-title="مباشر",RT العربية
+#EXTINF:-1 tvg-logo="https://live-radio-channels.com/media/tv-logo/rt-arabic-1049.webp" group-title="مباشر - أخبار",RT العربية
 https://rt-arb.rttv.com/dvr/rtarab/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://static.hiamag.com/styles/792x792/public/featured/2020/11/11/9908336-1117591675.jpg" group-title="مباشر",الشرق للأخبار
+#EXTINF:-1 tvg-logo="https://static.hiamag.com/styles/792x792/public/featured/2020/11/11/9908336-1117591675.jpg" group-title="مباشر - أخبار",الشرق للأخبار
 https://live-news.asharq.com/asharq.m3u8
-#EXTINF:-1 tvg-logo="https://palsawa.com/thumb/1200x630/uploads/images/Wqt1L.jpg" group-title="مباشر",الشرق العراقية
+#EXTINF:-1 tvg-logo="https://palsawa.com/thumb/1200x630/uploads/images/Wqt1L.jpg" group-title="مباشر - العراق",الشرق العراقية
 https://5d94523502c2d.streamlock.net/home/mystream/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/dijlah.svg" group-title="مباشر",دجلة
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/dijlah.svg" group-title="مباشر - العراق",دجلة
 https://ghaasiflu.online/Dijlah/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://www.semakurd.net/sites/default/files/imagecache/400xY/shemis-tv.jpg" group-title="مباشر",شمس العراقية
+#EXTINF:-1 tvg-logo="https://www.semakurd.net/sites/default/files/imagecache/400xY/shemis-tv.jpg" group-title="مباشر - العراق",شمس العراقية
 https://stream.shams.tv/hls/stream.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/fraudiay79/logos/master/sa/spacetoon.png" group-title="مباشر",سبيستون
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/fraudiay79/logos/master/sa/spacetoon.png" group-title="مباشر - أطفال",سبيستون
 https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/bein-xtra.svg" group-title="مباشر",beIN SPORTS XTRA (Xumo)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/bein-xtra.svg" group-title="مباشر - رياضة",beIN SPORTS XTRA (Xumo)
 https://bein-xtra-xumo.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/bein-xtra.svg" group-title="مباشر",beIN SPORTS XTRA (Alternative)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/bein-xtra.svg" group-title="مباشر - رياضة",beIN SPORTS XTRA (Alternative)
 https://bein-xtra-bein.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/bein-xtra.svg" group-title="مباشر",beIN SPORTS XTRA (Fire TV)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/bein-xtra.svg" group-title="مباشر - رياضة",beIN SPORTS XTRA (Fire TV)
 https://bein-beinxtrasports-firetv.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر",MILF
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر - محتوى خاص",MILF
 https://fasterwebtv.com/milf.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر",Big Dick
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر - محتوى خاص",Big Dick
 https://fasterwebtv.com/bigdick.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر",Fetish
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر - محتوى خاص",Fetish
 https://fasterwebtv.com/fetish.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر",Pornstar
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر - محتوى خاص",Pornstar
 https://fasterwebtv.com/pornstar.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر",Big Ass
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر - محتوى خاص",Big Ass
 https://fasterwebtv.com/bigass.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر",Interracial
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر - محتوى خاص",Interracial
 https://fasterwebtv.com/interracial.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر",Latina
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر - محتوى خاص",Latina
 https://fasterwebtv.com/latina.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر",POV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر - محتوى خاص",POV
 https://fasterwebtv.com/pov.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر",Blowjob
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر - محتوى خاص",Blowjob
 https://fasterwebtv.com/blowjob.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر",Live Cams
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر - محتوى خاص",Live Cams
 https://fasterwebtv.com/livecams.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر",Big Tits
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر - محتوى خاص",Big Tits
 https://fasterwebtv.com/bigtits.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر",Hardcore
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر - محتوى خاص",Hardcore
 https://fasterwebtv.com/hardcore.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر",Cuckold
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر - محتوى خاص",Cuckold
 https://fasterwebtv.com/cuckold.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر",Threesome
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر - محتوى خاص",Threesome
 https://fasterwebtv.com/threesome.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر",Russian
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر - محتوى خاص",Russian
 https://fasterwebtv.com/russian.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر",Lesbian
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر - محتوى خاص",Lesbian
 https://fasterwebtv.com/lesbian.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر",Rough
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر - محتوى خاص",Rough
 https://fasterwebtv.com/rough.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر",Gangbang
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر - محتوى خاص",Gangbang
 https://fasterwebtv.com/gangbang.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر",Anal
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر - محتوى خاص",Anal
 https://fasterwebtv.com/anal.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر",Compilation
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر - محتوى خاص",Compilation
 https://fasterwebtv.com/compilation.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر",Brunette
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر - محتوى خاص",Brunette
 https://fasterwebtv.com/brunette.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر",Blonde
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر - محتوى خاص",Blonde
 https://fasterwebtv.com/blonde.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر",Gay
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alittihad1977/drama-playlist/main/logos/special.svg" group-title="مباشر - محتوى خاص",Gay
 https://fasterwebtv.com/gay.m3u8
